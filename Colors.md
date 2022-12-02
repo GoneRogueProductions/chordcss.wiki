@@ -2,6 +2,8 @@
 ## And this is something chordcss does great!
 We have a long list of colors, and below is the grand LIST!
 
+***
+
 lg: #969696
 
 lg10: rgb(20,20,20)
