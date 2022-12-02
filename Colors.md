@@ -1,6 +1,7 @@
 # Nice colours=Nice webpage.
 ## And this is something chordcss does great!
 We have a long list of colors, and below is the grand LIST!
+`
 lg: #969696
 lg10: rgb(20,20,20)
 lg25: rgb(50,50,50)
@@ -58,3 +59,4 @@ suclinkemphasis: #1e7e34
 
 dg100: #343a40
 dg100: #343a40
+`
