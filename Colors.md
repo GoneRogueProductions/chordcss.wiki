@@ -20,7 +20,7 @@ We have a long list of colors, and below is the grand LIST!
 --c-dr: #800000;
 
 --c-b: #0000cc;
---c-lb: #8080ff;;
+--c-lb: #8080ff;
 --c-db:#000066;
 --c-vdb: #00004d;
 --c-vlb: #ccebff;
