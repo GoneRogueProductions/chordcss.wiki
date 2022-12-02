@@ -48,3 +48,13 @@ We have a long list of colors, and below is the grand LIST!
 --c-dg-100: #343a40;
 --c-dg-100: #343a40;
 ```
+# Backgrounds
+We have a list of backgrounds.
+```html
+<div class="c-bg-light"> <!-- Light grey background, black text -->
+<div class="c-bg-auto"> <!-- Light grey/dark grey background based on system theme, black/white text -->
+<div class="c-bg-dark"> <!-- Dark grey background, white text -->
+<div class="c-bg-auto-monochrome"> <!-- White/black background based on system theme, white/black text -->
+<div class="c-bg-white"> <!-- White background, black text -->
+<div class="c-bg-black"> <!-- Black background, white text -->
+```
