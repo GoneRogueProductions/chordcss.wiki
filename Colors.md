@@ -1,5 +1,5 @@
-# Nice colours=Nice webpage.
-## And this is something chordcss does great!
+# Colour Library.
+## And this is something ChordCSS does great!
 We have a long list of colors, and below is the grand LIST!
 ```css
 --c-lg: #969696;
