@@ -1,7 +1,7 @@
 # Colour Library
 We have a long list of colors, and below is the grand LIST!
 ```css
---c-lg: #969696;
+--c-lg: #969696; // bg-light
 --c-lg-10: rgb(20,20,20);
 --c-lg-25: rgb(50,50,50);
 --c-lg-50: rgb(100,100,100);
@@ -39,13 +39,13 @@ We have a long list of colors, and below is the grand LIST!
 --c-dpu:#330033;
 
 
---c-link: #007bff;
---c-link-emphasis: #0062cc;
+--c-link: #007bff; // Normal link color
+--c-link-emphasis: #0062cc; // Hovered-on link color
 
---c-suc-link: #28a745;
---c-suc-link-emphasis: #1e7e34;
+--c-suc-link: #28a745; // Green link
+--c-suc-link-emphasis: #1e7e34; // Darker green link
 
---c-dg-100: #343a40;
+--c-dg-100: #343a40; // bg-dark
 --c-dg-100: #343a40;
 ```
 # Backgrounds
