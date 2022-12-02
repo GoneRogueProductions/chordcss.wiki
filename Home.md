@@ -1,4 +1,4 @@
-# Welcome to the shorthandcss wiki!
+# Welcome to the chordCSS wiki!
 Here, you'll find all sorts of stuff on shorthandcss.
-## Shorthand CSS is the official gonerogue 
+## chordCSS is the official gonerogue 
 CSS framework!
