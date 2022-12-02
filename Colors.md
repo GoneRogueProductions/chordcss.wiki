@@ -1,5 +1,4 @@
-# Colour Library.
-## And this is something ChordCSS does great!
+# Colour Library
 We have a long list of colors, and below is the grand LIST!
 ```css
 --c-lg: #969696;
