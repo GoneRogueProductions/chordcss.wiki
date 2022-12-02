@@ -1,0 +1,1 @@
+_&copy; 2022 GoneRogue under the GNU-GPL License._
