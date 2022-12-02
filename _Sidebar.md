@@ -1,6 +1,6 @@
 ## Useful Pages
 
-[Contributing ](I'll edit later)
-[Code of Conduct ](I'll edit later)
-[Using shorthand ](edit later)
-[Examples ](I'll edit later)
+[Contributing ](http://gonerogue.ml)
+[Code of Conduct ](http://gonerogue.ml)
+[Using shorthand ](http://gonerogue.ml)
+[Examples ](http://gonerogue.ml)
