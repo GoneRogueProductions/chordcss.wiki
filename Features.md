@@ -46,7 +46,6 @@ We have a long list of colors, and below is the grand LIST!
 --c-suc-link-emphasis: #1e7e34; /* Darker green link */
 
 --c-dg-100: #343a40; /* bg-dark */
---c-dg-100: #343a40;
 ```
 # Backgrounds
 We have a list of backgrounds.
