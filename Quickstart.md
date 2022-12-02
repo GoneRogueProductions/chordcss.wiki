@@ -20,4 +20,4 @@ For example, for the `Coding` template, you would paste this:
 ```html
 <link rel="stylesheet" src="https://gonerogueproductions.github.io/chordcss/templates/coding/main.css">
 ```
-For more on templates, go to [https://github.com/GoneRogueProductions/chordcss/wiki/Templates](this wiki page).
+For more on templates, go to (https://github.com/GoneRogueProductions/chordcss/wiki/Templates)[this wiki page].
