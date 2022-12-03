@@ -1,5 +1,5 @@
-# chordcss is a powerful framework
-## How do we prove it, you may ask?
+# chordcss
+## How do we prove it, you may as
 Well - we made some example webpages written in chordcss, and also a kind of tutorial I suppose!
 
 ## Prerequisites to using chordcss
@@ -11,3 +11,4 @@ Well - we made some example webpages written in chordcss, and also a kind of tut
 ### Step 1 - inserting a body class
 - With chordcss, we provide a number of solutions for the base website theme, because dark mode is also a valid choice.
 - Also we have built-in light/dark mode depending on browser preference.
+- So now, pick a theme from our below options:
