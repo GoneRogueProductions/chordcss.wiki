@@ -1,6 +1,6 @@
 # chordcss
-## How do we prove it, you may as
-Well - we made some example webpages written in chordcss, and also a kind of tutorial I suppose!
+## Sounds great - how do I start?
+Well - we made some example webpages written in chordcss, and also a tutorial!
 
 ## Prerequisites to using chordcss
 - A basic understanding of vanilla CSS and HTML, if you're new to webdev try [w3schools](http://w3schools.com), their tutorials are great!
@@ -12,3 +12,16 @@ Well - we made some example webpages written in chordcss, and also a kind of tut
 - With chordcss, we provide a number of solutions for the base website theme, because dark mode is also a valid choice.
 - Also we have built-in light/dark mode depending on browser preference.
 - So now, pick a theme from our below options:
+- c-bg-auto-monochrome 
+ + Pure black text
+ + Pure white background
+- c-bg-auto
+ + Pure black text
+ + A tastefully cream background
+- c-bg-black
+ + Pure white text
+ + 
+- c-bg-light
+ + Pure black text
+ + A nice, warm background
+- c-bg-white
