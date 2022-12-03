@@ -86,8 +86,7 @@ color: var(--c-b);
 </body>
 </html>
 ```
-which outputs
-```html <html lang="en">
+`<html lang="en">
 <head>
     <style>
 #link {
@@ -112,5 +111,5 @@ which outputs
     <a href="#" id="link">chordcss is awesome!</a>
     <h3 id="hi">Hi!</h3>
 </body>
-</html>```
+</html>`
 ### Step 3 - Navbar time!
