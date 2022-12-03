@@ -29,3 +29,9 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 ##### c-bg-white
  + Pure black text
  + Pure white background
+### Step 2 - Colours
+- chordcss has many colours on offer - each major colour has at least 3 and normally five different colour variants
+- We store these hexadecimal values in the :root{} css element 
+- To add them to your code, you'll need some client-side CSS
+- First add a ```html <style>``` element.
+### Step 3 - Navbar time!
