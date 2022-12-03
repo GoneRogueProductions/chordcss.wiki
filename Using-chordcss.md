@@ -12,16 +12,16 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 - With chordcss, we provide a number of solutions for the base website theme, because dark mode is also a valid choice.
 - Also we have built-in light/dark mode depending on browser preference.
 - So now, pick a theme from our below options:
-- c-bg-auto-monochrome 
+##### c-bg-auto-monochrome 
  + Pure black text
  + Pure white background
-- c-bg-auto
+##### c-bg-auto
  + Pure black text
  + A tastefully cream background
-- c-bg-black
+##### c-bg-black
  + Pure white text
  + 
-- c-bg-light
+##### c-bg-light
  + Pure black text
  + A nice, warm background
-- c-bg-white
+##### c-bg-white
