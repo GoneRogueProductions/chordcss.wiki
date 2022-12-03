@@ -50,7 +50,8 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 - So in your ```<style>``` element, you'll want to create a new CSS tag
 - Say if we wanted to make this ```<a href="#" id="link">chordcss is awesome!</a>``` blue
 - We would put this into our ```<style>``` element:
-```css #link {
+```css 
+#link {
 color: var(--c-b);
 }
 ```
