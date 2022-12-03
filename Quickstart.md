@@ -3,7 +3,7 @@ _Since no JS is involved, there is no npm package._
 ## Add ChordCSS
 To get started, add ChordCSS into your `<head>`.
 ```html
-<link rel="stylesheet" href="https://gonerogueproductions.github.io/chordcss/main.css">
+<link rel="stylesheet" href="https://getchord.ml/main.css">
 ```
 ## Get Started
 Get started by typing this into your `<body>` tag.
@@ -18,6 +18,6 @@ This section tells you on how to use templates.
 Import the main CSS file into your HTML file then add the link to the CSS for your template by using the `readme.md` of that template.
 For example, for the `Coding` template, you would paste this:
 ```html
-<link rel="stylesheet" src="https://gonerogueproductions.github.io/chordcss/templates/coding/main.css">
+<link rel="stylesheet" src="https://getchord.ml/templates/coding/main.css">
 ```
 For more on templates, go to [this wiki page](https://github.com/GoneRogueProductions/chordcss/wiki/Templates).
