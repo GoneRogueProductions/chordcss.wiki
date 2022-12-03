@@ -33,5 +33,7 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 - chordcss has many colours on offer - each major colour has at least 3 and normally five different colour variants
 - We store these hexadecimal values in the :root{} css element 
 - To add them to your code, you'll need some client-side CSS
-- First add a ```html <style>``` element.
+- First add a ```<style>``` element.
+- In this you want to put the name of the colour you want to use - say dark orange.
+- ##### **We have a list of basic color codes**
 ### Step 3 - Navbar time!
