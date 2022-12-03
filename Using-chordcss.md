@@ -86,4 +86,31 @@ color: var(--c-b);
 </body>
 </html>
 ```
+which outputs
+```html <html lang="en">
+<head>
+    <style>
+#link {
+    color: var(--c-b);
+}
+#h1
+{
+    color: var(--c-dor)
+}
+#hi
+{
+    color: var(--c-lpu)
+}
+    </style>
+    <link rel="stylesheet" href="https:getchord.ml/main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chordcss Example 1</title>
+</head>
+<body class="c-bg-b">
+    <h1 id="h1">Hello World!</h1>
+    <a href="#" id="link">chordcss is awesome!</a>
+    <h3 id="hi">Hi!</h3>
+</body>
+</html>```
 ### Step 3 - Navbar time!
