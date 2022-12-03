@@ -48,6 +48,7 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 ##### Each colour has a light and dark variant, for example dr is darkred, lor is lightorange etc.
 #### Adding the colours to your code
 - So in your ```<style>``` element, you'll want to create a new CSS tag
+- Remember, all variables are prefixed by ```--c-```
 - Say if we wanted to make this ``` <a href="#" id="link">chordcss is awesome!</a>``` blue
 - We would put this into our ```<style>``` element:
 ```css 
