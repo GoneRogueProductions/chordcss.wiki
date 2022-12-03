@@ -35,5 +35,18 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 - To add them to your code, you'll need some client-side CSS
 - First add a ```<style>``` element.
 - In this you want to put the name of the colour you want to use - say dark orange.
-- ##### **We have a list of basic color codes**
+- **We have a list of basic color codes**
+#### Color codes
+- r for red
+- g for green
+- y for yellow
+- b for blue
+- bl for monochrome
+- pu for purple
+- or for orange
+- and a set of lg values: ```lg-10, lg-25, lg-50, lg-75 and lg-100```
+##### Each colour has a light and dark variant, for example dr is darkred, lor is lightorange etc.
+#### Adding the colours to your code
+- So in your ```<style>``` element, you'll want to create a new CSS tag
+- Say if we wanted to make this ```<a href="#">chordcss is awesome!</a>``` blue
 ### Step 3 - Navbar time!
