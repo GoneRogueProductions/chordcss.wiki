@@ -15,13 +15,17 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 ##### c-bg-auto-monochrome 
  + Pure black text
  + Pure white background
+ + Variant on browser theme
 ##### c-bg-auto
  + Pure black text
  + A tastefully cream background
+ + Variant on browser theme
 ##### c-bg-black
  + Pure white text
- + 
+ + Pure black background
 ##### c-bg-light
  + Pure black text
  + A nice, warm background
 ##### c-bg-white
+ + Pure black text
+ + Pure white background
