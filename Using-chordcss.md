@@ -52,5 +52,5 @@ Well - we made some example webpages written in chordcss, and also a tutorial!
 - We would put this into our ```<style>``` element:
 ```css #link {
 color: var(--c-b);
-}```
+} ```
 ### Step 3 - Navbar time!
