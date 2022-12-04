@@ -88,3 +88,4 @@ color: var(--c-b);
 ```
 - Check out [this site](http://getchord.ml/examples/ex1.html) for the document
 ### Step 3 - Navbar time!
+I havent figured this out yet lol
