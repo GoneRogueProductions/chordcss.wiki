@@ -5,8 +5,6 @@
 
 **First Version v0.01**
 > Stored in /archive/v0.01.min.css
-> The first version
-> To use this its
  ```html
 <link rel="stylesheet" href="https://getchord.ml/archive/v0.01.min.css">
 ```
