@@ -87,5 +87,8 @@ color: var(--c-b);
 </html>
 ```
 - Check out [this site](http://getchord.ml/examples/ex1.html) for the document
-### Step 3 - Navbar time!
-I havent figured this out yet lol
+### Step 3 - Icons!
+- chordcss has a built-in icon framework.
+- The icons are partly designed by our deisgner friends and partly found on other GitHub projects.
+- Below is a list of icon classes:
+- ##### List of icons
