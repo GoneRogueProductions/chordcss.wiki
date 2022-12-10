@@ -105,7 +105,8 @@ color: var(--c-b);
 - Then you can use a html element to invoke them
 - I recommend the i class for consitency across websites, but its up to you really.
 - Then add a class, and watch in wonder as the css does the rest!
-- Example: ```html
+- Example: 
+```html
 <i class="ci-github"></i>
 ```
 - The ci stands for chord icons
