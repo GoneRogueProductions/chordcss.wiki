@@ -102,3 +102,14 @@ color: var(--c-b);
 
 #### Using icons on your website
 - The first step is to install the framework in the usual way, here the dev version has the best icons support, as the new icons are always seen here first!
+- Then you can use a html element to invoke them
+- I recommend the i class for consitency across websites, but its up to you really.
+- Then add a class, and watch in wonder as the css does the rest!
+- Example: ```html
+<i class="ci-github"></i>
+```
+- The ci stands for chord icons
+#### Behind the scenes - icons
+- Our icons are made in Inkscape or on GitHub in SVG format, then turned into a font using FontForge.
+- We then add them in through @fontface
+- And we use the ::before pseudo-element to add in content and some pre-built font settings
