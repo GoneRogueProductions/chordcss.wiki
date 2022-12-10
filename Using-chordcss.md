@@ -114,3 +114,4 @@ color: var(--c-b);
 - Our icons are made in Inkscape or on GitHub in SVG format, then turned into a font using FontForge.
 - We then add them in through @fontface
 - And we use the ::before pseudo-element to add in content and some pre-built font settings
+- We use the .otf file type to store our fonts, in /fonts
