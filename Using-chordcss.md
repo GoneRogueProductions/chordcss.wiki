@@ -91,4 +91,14 @@ color: var(--c-b);
 - chordcss has a built-in icon framework.
 - The icons are partly designed by our deisgner friends and partly found on other GitHub projects.
 - Below is a list of icon classes:
-- #### List of icons
+#### List of icons
+- ci-house
+- ci-github
+- ci-file
+- ci-lock
+- ci-css3
+- ci-html5
+- ci-img
+
+#### Using icons on your website
+- The first step is to install the framework in the usual way, here the dev version has the best icons support, as the new icons are always seen here first!
