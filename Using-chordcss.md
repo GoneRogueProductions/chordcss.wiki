@@ -133,3 +133,7 @@ color: var(--c-b);
 - This creates a basic and yet customisable navbar. 
 - You can add background colors and the like in your CSS.
 - Check out the getchord.ml page for a navbar example.
+### Step 5 - Headings
+- Give our page some responsive headings!
+- To make a header width-responsive, use classes c-h1w, c-h2w etc.
+- And to make it height-responsive, use c-h1h, c-h2h etc.
