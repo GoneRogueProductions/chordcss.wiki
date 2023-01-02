@@ -115,3 +115,21 @@ color: var(--c-b);
 - We then add them in through @fontface
 - And we use the ::before pseudo-element to add in content and some pre-built font settings
 - We use the .otf file type to store our fonts, in /fonts
+
+### Step 4 - Navbar
+- chordcss has great navbar support
+- It's pretty much just a case of chuckng in a class!
+#### Add Your Navbar
+- Add some navbar code
+```html
+<link rel="stylesheet" href="https://getchord.ml/main.css">
+<div class="c-nav">
+<a href="#">Hello</a>
+<a href="#">World</a>
+</div>
+```
+- Basically we just made our navbar div have the class c-nav
+- Pretty easy right!
+- This creates a basic and yet customisable navbar. 
+- You can add background colors and the like in your CSS.
+- Check out the getchord.ml page for a navbar example.
