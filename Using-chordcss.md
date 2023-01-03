@@ -137,3 +137,13 @@ color: var(--c-b);
 - Give our page some responsive headings!
 - To make a header width-responsive, use classes c-h1w, c-h2w etc.
 - And to make it height-responsive, use c-h1h, c-h2h etc.
+- Examples:
+```html
+<div class="c-h3h">Hello World</div>
+```
+- The above code makes 'Hello World' a h3 based on height
+
+```html
+<div class="c-h5w">Hi Mum!</div>
+```
+- The above code shows Hi Mum! in a h5 based on width
