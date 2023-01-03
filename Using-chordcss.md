@@ -1,7 +1,7 @@
 # chordcss
 ## Sounds great - how do I start?
 Well - we made some example webpages written in chordcss, and also a tutorial!
-## To find the code used in this tutorial, go to [this page].(http://getchord.ml/tutorial.html)
+## To find the code used in this tutorial, go to [this page(http://getchord.ml/tutorial.html).
 ## Prerequisites to using chordcss
 - A basic understanding of vanilla CSS and HTML, if you're new to webdev try [w3schools](http://w3schools.com), their tutorials are great!
 - Installation on your website, if you haven't done so already check out [this](Http://GitHub.com/gonerogueproductions/chordcss/wiki/quickstart) tutorial 
