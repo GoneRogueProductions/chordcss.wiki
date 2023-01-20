@@ -147,3 +147,4 @@ color: var(--c-b);
 <div class="c-h5w">Hi Mum!</div>
 ```
 - The above code shows Hi Mum! in a h5 based on width
+#### This tutorial's source code is here: [this page.](http://getchord.ml/tutorial.html)
